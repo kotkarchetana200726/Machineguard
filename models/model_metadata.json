@@ -1,0 +1,21 @@
+{
+  "model_name": "Random Forest",
+  "target_column": "Machine failure",
+  "feature_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "test_metrics": {
+    "accuracy": 0.9795,
+    "precision": 0.7213,
+    "recall": 0.6471,
+    "f1": 0.6822,
+    "roc_auc": 0.9613
+  }
+}
